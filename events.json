@@ -1,0 +1,23 @@
+[
+  {
+    "name": "octo-dashboard",
+    "description": "A dashboard for tracking open-source activity.",
+    "owner": "octocat",
+    "url": "https://github.com/octocat/octo-dashboard",
+    "starredAt": "2024-04-12"
+  },
+  {
+    "name": "stellar-notes",
+    "description": "A simple note-taking app built with vanilla JavaScript.",
+    "owner": "hubot",
+    "url": "https://github.com/hubot/stellar-notes",
+    "starredAt": "2024-05-03"
+  },
+  {
+    "name": "pixel-portfolio",
+    "description": "A minimalist portfolio template for developers.",
+    "owner": "monalisa",
+    "url": "https://github.com/monalisa/pixel-portfolio",
+    "starredAt": "2024-06-18"
+  }
+]
